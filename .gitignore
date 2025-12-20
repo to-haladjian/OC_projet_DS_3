@@ -1,0 +1,15 @@
+# Ignore everything
+*
+
+# Allow directories
+!*/
+
+# Keep specific files
+!Haladjian_Thomas-Oshagan_1_notebook_102024_V3.ipynb
+!Haladjian_Thomas-Oshagan_2_notebook_102024.ipynb
+!Model V1 Emission.ipynb
+!Model V2.ipynb
+!poetry.lock
+!pyproject.toml
+!README.md
+!.gitignore
